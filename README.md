@@ -1,8 +1,18 @@
+![Bar Chart Balancing · 16-zone balancing · Streamlit · Plotly](docs/assets/readme/hero.svg)
+
 # Bar Chart Balancing — Vastu zone balancing tool
 
 A small Streamlit web app for Vastu consultants: enter the area of each of the 16 compass zones of a home or commercial premises, see the distribution as a colour-coded bar chart, balance the zones toward the average and download a PDF report for the client.
 
 **Status:** Working tool, configured for deployment on Render.
+
+[Getting started](#getting-started) · [Features](#features) · [License](#license)
+
+## Read the chart
+
+![Enter 16 areas → Balance values → Export a PDF](docs/assets/readme/workflow.svg)
+
+The [balancing routine](balance.py) recalculates its upper and lower bounds from the current average and extremes. Try changing the step size while holding all 16 inputs fixed, then compare the chart with the [PDF export](pdf.py).
 
 ## Overview
 

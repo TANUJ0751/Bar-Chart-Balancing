@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 135" width="960" height="135" role="img" aria-labelledby="title description" color="#F7FBFF">
+<title id="title">Read the chart</title>
+<desc id="description">Enter 16 areas → Balance values → Export a PDF</desc>
+<rect x="0" y="0" width="960" height="135" rx="18" fill="#10263D" opacity="1"/>
+<path d="M160 43H800" stroke="#FFBF68" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="160" cy="43" r="19" stroke="#FFBF68" fill="#10263D" stroke-width="2"/>
+<text x="160" y="50" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#F7FBFF" text-anchor="middle">1</text>
+<text x="160" y="105" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F7FBFF" text-anchor="middle">Enter 16 areas</text>
+<circle cx="480" cy="43" r="19" stroke="#FFBF68" fill="#10263D" stroke-width="2"/>
+<text x="480" y="50" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#F7FBFF" text-anchor="middle">2</text>
+<text x="480" y="105" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F7FBFF" text-anchor="middle">Balance values</text>
+<circle cx="800" cy="43" r="19" stroke="#FFBF68" fill="#10263D" stroke-width="2"/>
+<text x="800" y="50" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#F7FBFF" text-anchor="middle">3</text>
+<text x="800" y="105" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F7FBFF" text-anchor="middle">Export a PDF</text>
+<circle cx="160" cy="43" r="5" fill="#FFBF68" opacity="0"><animate attributeName="cx" values="182;458;502;778" keyTimes="0;.45;.55;1" dur="4s"/><animate attributeName="opacity" values="0;1;1;0;1;1;0" keyTimes="0;.05;.45;.5;.55;.95;1" dur="4s"/></circle>
+</svg>

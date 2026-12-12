@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-labelledby="title description" color="#F7FBFF">
+<title id="title">Bar Chart Balancing</title>
+<desc id="description">16-zone balancing · Streamlit · Plotly</desc>
+<rect x="0" y="0" width="960" height="250" rx="18" fill="#10263D" opacity="1"/>
+<circle opacity=".28" cx="777" cy="125" r="93" stroke="#FFBF68" fill="none" stroke-width="0.45"/>
+<circle opacity=".28" cx="777" cy="125" r="121" stroke="#FFBF68" fill="none" stroke-width="0.45"/>
+<circle opacity=".28" cx="777" cy="125" r="152" stroke="#FFBF68" fill="none" stroke-width="0.45"/>
+<path d="M42 47H77" stroke="#FFBF68" stroke-width="4" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="91" y="53" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFBF68" text-anchor="start">16-ZONE BALANCING</text>
+<text x="42" y="142" font-family="Arial, sans-serif" font-size="51" font-weight="700" fill="#F7FBFF" text-anchor="start">Bar Chart Balancing</text>
+<rect x="42" y="175" width="137" height="41" rx="12" fill="#FFBF68" opacity="0.13"/>
+<text x="56" y="203" font-family="Arial, sans-serif" font-size="20" font-weight="500" fill="#FFBF68" text-anchor="start">Streamlit</text>
+<rect x="192" y="175" width="101" height="41" rx="12" fill="#FFBF68" opacity="0.13"/>
+<text x="206" y="203" font-family="Arial, sans-serif" font-size="20" font-weight="500" fill="#FFBF68" text-anchor="start">Plotly</text>
+<g transform="translate(650 35)">
+<circle cx="128" cy="90" r="78" stroke="#FFBF68" fill="none" stroke-width="3"/>
+<circle cx="128" cy="90" r="54" stroke="#FFBF68" fill="none" stroke-width="1"/>
+<g transform="rotate(0.0 128 90)"><path d="M128 13v14" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(22.5 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(45.0 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(67.5 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(90.0 128 90)"><path d="M128 13v14" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(112.5 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(135.0 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(157.5 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(180.0 128 90)"><path d="M128 13v14" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(202.5 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(225.0 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(247.5 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(270.0 128 90)"><path d="M128 13v14" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(292.5 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(315.0 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="rotate(337.5 128 90)"><path d="M128 13v7" stroke="#F7FBFF" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><path d="M150 45L139 101L106 135L117 79ZM117 79L139 101" stroke="#FFBF68" stroke-width="4" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
